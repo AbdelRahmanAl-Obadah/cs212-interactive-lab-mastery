@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive C++ data structures study companion for the five CS212 practical labs.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<title>CS212 Interactive Lab Mastery</title>
+<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./vendor/codemirror.css">
+<script defer src="./vendor/codemirror.js"></script>
+<script defer src="./vendor/clike.js"></script>
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<div class="layout">
+<aside id="sidebar" aria-label="Course navigation">
+<a href="#dashboard" class="brand"><span class="brand-icon" aria-hidden="true">⌘</span><span>CS212 <small>INTERACTIVE LAB MASTERY</small></span></a>
+<nav id="nav"></nav>
+<div class="sidebar-footer">Data Structures in C++<br><span>JUST practical exam companion</span></div>
+</aside>
+<div class="surface">
+<header class="topbar">
+<button id="menu" class="icon" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+<div id="crumb" aria-label="Breadcrumb"></div>
+<button id="search-button" class="search-trigger" aria-keyshortcuts="Control+K Meta+K">⌕ <span>Search course</span> <kbd>⌘ K</kbd></button>
+<button id="language" class="icon" aria-label="Change explanation language">ع</button>
+<button id="theme" class="icon" aria-label="Change color theme">◐</button>
+</header>
+<main id="main" tabindex="-1"></main>
+</div>
+</div>
+<dialog id="search-dialog">
+<form method="dialog"><button class="icon" aria-label="Close search">×</button></form>
+<label for="search">Search functions, concepts, and labs</label>
+<input id="search" autocomplete="off" type="search" placeholder="Try removeDuplicates or pointer">
+<div id="search-results"></div>
+</dialog>
+</body>
+</html>
